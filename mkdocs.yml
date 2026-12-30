@@ -1,0 +1,30 @@
+site_name: Local AI Lab
+site_description: Building and documenting a CPU-only local AI environment
+site_url: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/
+repo_url: https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY
+repo_name: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - content.action.edit
+nav:
+  - Home: index.md
+  - Build guide: BUILD.md
+  - Versions: VERSIONS.md
+  - Optimisation: OPTIMISATION.md
+  - Troubleshooting: TROUBLESHOOTING.md
+  - Testing: TESTING.md
+  - Security: SECURITY.md
+  - Commands: COMMANDS.md
+  - Screenshots: SCREENSHOTS.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
