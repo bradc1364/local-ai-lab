@@ -1,8 +1,8 @@
 site_name: Local AI Lab
 site_description: Building and documenting a CPU-only local AI environment
-site_url: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/
-repo_url: https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY
-repo_name: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY
+site_url: https://bradc1364.github.io/local-ai-lab/
+repo_url: https://github.com/bradc1364/local-ai-lab
+repo_name: bradc1364/local-ai-lab
 theme:
   name: material
   features:
