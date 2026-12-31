@@ -11,6 +11,12 @@ The tested host was an Intel Core i5-10310U laptop with 16 GB RAM and Intel UHD 
 5. **Give the host enough resources.** The laptop still needs CPU and RAM for Windows, browser tabs and other applications.
 6. **Use the VM as an on-demand environment.** Shut it down when finished to release the resources allocated to it.
 
+## CPU bottleneck observed
+
+The following screenshot shows the CPU bottleneck encountered during testing.
+
+![CPU bottleneck during testing](images/cpu-bottle-neck-problem.png)
+
 ## Useful commands
 
 ```bash
