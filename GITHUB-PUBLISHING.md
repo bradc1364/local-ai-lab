@@ -12,40 +12,16 @@ You do **not** need to start the Ubuntu VM to edit or publish this documentation
 
 Do not try to edit files while they are still inside the ZIP preview.
 
-## Part 2 — Create the GitHub repository
+## Part 2 — Repository settings
 
-If you have already created your GitHub repository, you can skip this part.
+The `mkdocs.yml` file is already configured for this repository:
 
-1. Sign in at [GitHub](https://github.com/).
-2. Create a new repository. A suitable name is `local-ai-lab`.
-3. Choose **Public** if you want employers and other people to view it, or **Private** if you want to keep it restricted.
-4. Do not initialise it with a README, licence or `.gitignore` because this project already contains those files.
-5. Create the repository.
+- Site URL: https://bradc1364.github.io/local-ai-lab/
+- Repository: https://github.com/bradc1364/local-ai-lab
 
-## Part 3 — Upload the project with GitHub Desktop
+You do not need to change these settings unless the repository address changes.
 
-1. Install and open [GitHub Desktop](https://desktop.github.com/), then sign in.
-2. Select **File → Add Local Repository…**.
-3. Browse to the extracted `local-ai-lab-github` folder and select it.
-4. If GitHub Desktop says it is not a Git repository, choose the option to create a repository in that folder. Keep the existing files.
-5. In the **Publish repository** prompt, choose the repository name you created.
-6. Choose whether to keep it public or private, then publish.
-
-If you created an empty repository on the GitHub website first, GitHub Desktop may instead offer **Publish repository** or **Publish branch**. Follow the prompt and ensure you publish to the intended repository.
-
-## Part 4 — Set your repository details
-
-Open mkdocs.yml in a text editor such as Notepad or Visual Studio Code. Check that site_url and repo_url point to your own GitHub Pages site and repository. If you are using the existing Local AI Lab repository, these values are already configured correctly and do not need changing.
-
-Replace both placeholders:
-- `YOUR-GITHUB-USERNAME` with your GitHub username.
-- `YOUR-REPOSITORY` with the exact repository name.
-
-For example, if your username is `alex123` and the repository is `local-ai-lab`, the site URL becomes `https://alex123.github.io/local-ai-lab/`.
-
-Save the file.
-
-## Part 5 — Enable GitHub Pages
+## Part 3 — Enable GitHub Pages
 
 1. Open your repository on GitHub.com.
 2. Go to **Settings → Pages**.
@@ -56,33 +32,38 @@ Save the file.
 
 The first deployment can take a few minutes. If it fails, open the failed workflow in the Actions tab and read the error log.
 
-## Part 6 — Add screenshots
+## Part 4 — Add screenshots
 
-1. Open the extracted project folder on your computer.
-2. Open `docs`, then open `images`.
-3. Copy your screenshots into that `images` folder.
-4. Use short, clear filenames with lowercase letters and hyphens. For example:
-   - `virtualbox-vm-settings.png`
-   - `ubuntu-terminal.png`
-   - `docker-containers.png`
-   - `ollama-models.png`
-   - `open-webui-chat.png`
-   - `n8n-workflow.png`
-   - `n8n-successful-execution.png`
-5. Open `docs/SCREENSHOTS.md` and follow its examples to add each image to the right page.
-6. To show an image on a page, add Markdown like this:
+Screenshots are stored in `docs/images/`.
 
-   ```markdown
-   ![Docker containers running](images/docker-containers.png)
-   ```
+The project currently includes these images:
 
-   This example is for an image used from a page directly inside `docs/`. If you add the image to `docs/BUILD.md`, the same relative path works.
+| Screenshot | Filename | Documentation page |
+|---|---|---|
+| VirtualBox VM settings | `vm-settings.png` | Build guide |
+| Additional VM settings | `vm-settings (2).png` | Build guide |
+| Further VM settings | `vm-settings (3).png` | Build guide |
+| CPU bottleneck | `cpu-bottle-neck-problem.png` | Optimisation |
+| Docker | `docker.png` | Build guide |
+| Ollama models | `ai-models.png` | Testing |
+| Open WebUI | `open-webui.png` | Build guide |
+| n8n workflow | `n8n-layout.png` | Build guide |
+| Alternative n8n workflow | `n8n-layout (2).png` | Build guide |
 
-7. Save the edited Markdown file.
+### Adding more screenshots
+
+1. Open the project folder on your PC.
+2. Open docs/images/.
+3. Copy your new screenshot into that folder.
+4. Use a short, descriptive filename.
+5. Add the image to the relevant Markdown page.
+6. Save the edited Markdown file.
+
+5. Save the edited Markdown file.
 
 **Important:** Before uploading screenshots, crop or blur passwords, API keys, tokens, private email addresses, public IP addresses if you do not want them exposed, and any personal information. Do not upload `.env` files or screenshots showing secret values.
 
-## Part 7 — Update the website later
+## Part 6 — Update the website later
 
 Whenever you want to change the documentation:
 
