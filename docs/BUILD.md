@@ -13,6 +13,14 @@ This guide describes the overall build path. Some exact installation choices can
 
 The project used a Windows 11 host with an Intel Core i5-10310U, 16 GB RAM and Intel UHD integrated graphics. The VM was later configured with 3 virtual CPUs. Do not assume the exact RAM or disk allocation from this guide; check the VM's own settings.
 
+### VirtualBox settings
+
+![VirtualBox VM settings](images/vm-settings.png)
+
+![Additional VirtualBox settings](<images/vm-settings (2).png>)
+
+![Further VirtualBox settings](<images/vm-settings (3).png>)
+
 ## 2. Install Docker
 
 Install Docker Engine and the Compose plugin using the official Ubuntu instructions:
@@ -25,6 +33,10 @@ docker --version
 docker compose version
 sudo docker ps
 ```
+
+### Docker running
+
+![Docker containers](images/docker.png)
 
 ## 3. Install Ollama
 
@@ -56,6 +68,10 @@ The exact final Docker command and image digest were not retained in the project
 
 After starting it, open the forwarded host port in a browser and confirm that the interface can see the Ollama models.
 
+### Open WebUI interface
+
+![Open WebUI](images/open-webui.png)
+
 ## 5. Run n8n
 
 n8n was run in Docker. The tested setup used host networking so the container could reach the Ollama API at `http://127.0.0.1:11434`.
@@ -73,6 +89,12 @@ The workflow experiment used:
 - Calculator tool
 
 The trigger was a manual execution trigger. A chat trigger was not used in the captured workflow. The workflow returned correct arithmetic output during testing, but the available evidence did not conclusively confirm the Calculator tool's internal invocation trace.
+
+### n8n workflow layout
+
+![n8n workflow](images/n8n-layout.png)
+
+![n8n workflow alternative view](<images/n8n-layout (2).png>)
 
 ## 7. Start and stop the environment
 
