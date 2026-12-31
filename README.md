@@ -23,11 +23,15 @@ The documentation is built with MkDocs Material and deployed to GitHub Pages usi
 
 ## Quick start
 
-1. Download and extract this repository ZIP.
-2. Follow `GITHUB-PUBLISHING.md` to create a GitHub repository and publish it.
-3. Replace the GitHub username and repository placeholders in `mkdocs.yml`.
-4. Add your own screenshots to `docs/images/` and follow `docs/SCREENSHOTS.md`.
-5. Commit and push changes; GitHub Actions rebuilds the Pages site.
+### Using the documentation
+Visit the [Local AI Lab documentation](https://bradc1364.github.io/local-ai-lab/) and follow the guides to understand the setup, installation and configuration.
+
+### Creating your own copy
+1. Fork or download this repository.
+2. Follow `GITHUB-PUBLISHING.md` to publish your own copy.
+3. Update the GitHub username and repository details in `mkdocs.yml`.
+4. Add your own screenshots to `docs/images/`.
+5. Commit and push changes; GitHub Actions rebuilds your documentation website.
 
 ## Project layout
 
