@@ -17,9 +17,9 @@ The project used a Windows 11 host with an Intel Core i5-10310U, 16 GB RAM and I
 
 ![VirtualBox VM settings](images/vm-settings.png)
 
-![Additional VirtualBox settings](<images/vm-settings (2).png>)
+![Additional VirtualBox settings](images/vm-settings%20(2).png)
 
-![Further VirtualBox settings](<images/vm-settings (3).png>)
+![Further VirtualBox settings](images/vm-settings%20(3).png)
 
 ## 2. Install Docker
 
