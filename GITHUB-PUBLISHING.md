@@ -14,6 +14,8 @@ Do not try to edit files while they are still inside the ZIP preview.
 
 ## Part 2 — Create the GitHub repository
 
+If you have already created your GitHub repository, you can skip this part.
+
 1. Sign in at [GitHub](https://github.com/).
 2. Create a new repository. A suitable name is `local-ai-lab`.
 3. Choose **Public** if you want employers and other people to view it, or **Private** if you want to keep it restricted.
@@ -33,7 +35,7 @@ If you created an empty repository on the GitHub website first, GitHub Desktop m
 
 ## Part 4 — Set your repository details
 
-Open `mkdocs.yml` in a text editor such as Notepad or Visual Studio Code.
+Open mkdocs.yml in a text editor such as Notepad or Visual Studio Code. Check that site_url and repo_url point to your own GitHub Pages site and repository. If you are using the existing Local AI Lab repository, these values are already configured correctly and do not need changing.
 
 Replace both placeholders:
 - `YOUR-GITHUB-USERNAME` with your GitHub username.
