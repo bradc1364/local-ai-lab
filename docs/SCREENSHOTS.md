@@ -6,17 +6,17 @@ Put your screenshots in this folder:
 docs/images/
 ```
 
-Suggested filenames:
+filenames:
 
-| Screenshot | Suggested filename | Best page |
+| Screenshot | Actual filename | Page |
 |---|---|---|
-| VirtualBox VM settings | `virtualbox-vm-settings.png` | Build guide |
-| Ubuntu terminal/system | `ubuntu-terminal.png` | Build guide |
-| Running Docker containers | `docker-containers.png` | Build guide |
-| Installed Ollama models | `ollama-models.png` | Testing |
-| Open WebUI chat | `open-webui-chat.png` | Build guide |
-| n8n workflow canvas | `n8n-workflow.png` | Build guide |
-| Successful n8n execution | `n8n-execution.png` | Testing |
+| VirtualBox VM settings | `vm-settings.png` | Build guide |
+| CPU bottleneck problem | `cpu-bottle-neck-problem.png` | Optimisation |
+| Docker | `docker.png` | Build guide |
+| Ollama models | `ai-models.png` | Testing |
+| Open WebUI | `open-webui.png` | Build guide |
+| n8n workflow layout | `n8n-layout.png` | Build guide |
+| n8n workflow layout (alternative) | `n8n-layout (2).png` | Build guide |
 
 ## Add an image to a page
 
