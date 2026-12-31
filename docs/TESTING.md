@@ -12,6 +12,10 @@ Models present during testing included:
 
 The exact final installed set should be checked with `ollama list` before attempting to reproduce a test.
 
+### Models visible in Ollama
+
+![AI models available in Ollama](images/ai-models.png)
+
 ## Observed results
 
 | Test | Approximate observation |
