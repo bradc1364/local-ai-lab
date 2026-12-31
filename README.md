@@ -6,6 +6,8 @@ A documented local AI environment built in an Ubuntu Server virtual machine on a
 
 ## Documentation website
 
+**[Visit the Local AI Lab documentation](https://bradc1364.github.io/local-ai-lab/)**
+
 The documentation is built with MkDocs Material and deployed to GitHub Pages using GitHub Actions.
 
 - [Start here](docs/index.md)
