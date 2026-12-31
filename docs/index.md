@@ -27,4 +27,4 @@ Use the navigation to read the [build guide](BUILD.md), [software versions](VERS
 
 ## Evidence
 
-Screenshots can be added to the `images` folder. See the [screenshot guide](SCREENSHOTS.md) for filenames and examples.
+Screenshots documenting the build, configuration and testing are included throughout the documentation. See the [screenshot guide](SCREENSHOTS.md) for an overview of the available images.
